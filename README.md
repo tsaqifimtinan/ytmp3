@@ -1,6 +1,10 @@
-# 🎵 YouTube, YouTube Music & SoundCloud to MP3 Converter
+# YouTube, YouTube Music & SoundCloud to MP3 Converter
 
 A powerful Python tool that downloads audio from YouTube, YouTube Music, and SoundCloud, converting them to high-quality MP3 files (320kbps) with complete metadata preservation including title, artist, album art, and more.
+
+**Status**: 
+- ✅ `mp3converter.py` - **Current & Maintained**
+- ❌ `mp3converter_gui.py` - **Outdated & Not Recommended**
 
 ## ✨ Features
 
@@ -190,7 +194,3 @@ This project is for educational and personal use only. Please respect YouTube's,
 This tool is intended for downloading content that you have permission to download. Users are responsible for complying with copyright laws and platform terms of service.
 
 ---
-
-**Status**: 
-- ✅ `mp3converter.py` - **Current & Maintained**
-- ❌ `mp3converter_gui.py` - **Outdated & Not Recommended**
